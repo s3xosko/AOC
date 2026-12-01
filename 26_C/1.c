@@ -6,7 +6,7 @@ int main() {
     // printf("%c", '\n');
     // return 0;
 
-    char* input = load_file_to_string("input1");
+    char* input = load_file_to_string("1_input");
     printf("%lu = dlzka bufru\n", strlen(input));
 
 
