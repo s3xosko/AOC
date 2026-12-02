@@ -1,1 +1,5 @@
+# invisible folders
+.*/
+
+# C binaries
 *.out
